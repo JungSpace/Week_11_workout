@@ -1,0 +1,41 @@
+{
+  "main": {
+    "project_title": "캡스톤 프로젝트 소개"
+  },
+  "subject": {
+    "title": "작품주제",
+    "project_name": "VocaMate",
+    "summary": "AI를 이용한 영단어 앱"
+  },
+  "rationale": {
+    "title": "실용적 근거",
+    "problem": "AI를 통한 학습이 효율적",
+    "grounds": [
+      "2023년 680만 달러에서 2032년 3000만 달러로 전망"
+    ],
+    "value": "시간 절약, 접근성 향상"
+  },
+  "features": {
+    "title": "핵심기능",
+    "items": [
+      "단어별 AI 예문 생성",
+      "메모장",
+      "TTS"
+    ]
+  },
+  "environment": {
+    "title": "구현환경",
+    "items": [
+      "Front-End(프론트엔드): Flutter",
+      "Back-End(백엔드): firebase",
+      "Deploy(배포): AWS EC2(Amazon Elastic Compute Cloud), 또는 로컬"
+    ]
+  },
+  "team": {
+    "title": "팀원 구성 및 역할",
+    "members": [
+      "김민수 — firebase, Gemini API",
+      "정우주 — 프론트엔드, UI,UX 디자인"
+    ]
+  }
+}

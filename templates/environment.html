@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ data.title }}</title>
+</head>
+<body>
+    <h1>{{ data.title }}</h1>
+    
+    <ul>
+        {% for item in data['items'] %}
+            <li>{{ item }}</li>
+        {% endfor %}
+    </ul>
+
+    <br>
+    <a href="/">← 홈</a>
+</body>
+</html>

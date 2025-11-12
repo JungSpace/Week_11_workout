@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ data.title }}</title>
+</head>
+<body>
+    <h1>{{ data.title }}</h1>
+    
+    <p>
+        <strong>문제:</strong> {{ data.problem }}
+    </p>
+    
+    <p><strong>근거:</strong></p>
+    <ul>
+        {% for item in data.grounds %}
+            <li>{{ item }}</li>
+        {% endfor %}
+    </ul>
+    
+    <p>
+        <strong>가치:</strong> {{ data.value }}
+    </p>
+
+    <br>
+    <a href="/">← 홈</a>
+</body>
+</html>
